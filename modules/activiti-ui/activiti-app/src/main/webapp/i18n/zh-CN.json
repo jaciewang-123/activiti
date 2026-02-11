@@ -1,0 +1,99 @@
+{
+  "GENERAL": {
+    "MAIN-TITLE": "Activiti",
+    "ERROR": {
+      "GENERIC": "抱歉，发生了错误...",
+      "UNKNOWN": "抱歉，执行请求的操作时发生未知错误。",
+      "BAD_REQUEST": "执行请求的操作时发生错误",
+      "NOT_FOUND": "你尝试访问的资源不存在",
+      "UNAUTHORIZED": "你需要登录后才能执行该操作。",
+      "FORBIDDEN": "你无权执行请求的操作",
+      "INTERNAL_SERVER_ERROR": "抱歉，执行请求的操作时发生意外错误。",
+      "QUOTA-EXCEEDED-RUNTIME-APPS": "作为试用用户，你最多可同时部署 {{quota}} 个应用。",
+      "QUOTA-EXCEEDED-LICENSE-APPS": "当前许可证仅允许同时部署 {{quota}} 个应用。"
+    },
+    "ACTION": {
+      "LOGOUT": "退出登录",
+      "HELP": "新手引导",
+      "EDIT-PROFILE": "编辑个人资料",
+      "SAVE": "保存",
+      "CANCEL": "取消",
+      "CLOSE": "关闭",
+      "DEPLOY": "部署",
+      "ABOUT": "关于 Alfresco Activiti"
+    }
+  },
+  "LOGIN": {
+    "TITLE": "登录",
+    "USERNAME": "用户名",
+    "USERNAME-PLACEHOLDER": "请输入用户名",
+    "PASSWORD": "密码",
+    "PASSWORD-PLACEHOLDER": "请输入密码",
+    "INVALID-CREDENTIALS": "账号或密码错误",
+    "ACTION": {
+      "CONFIRM": "登录"
+    }
+  },
+  "ACCOUNT": {
+    "ACTIVATE": {
+      "TITLE": "激活账号",
+      "ACTIVATING-MESSAGE": "请稍候 {{userFullName}}，正在激活你的账号...",
+      "SUCCESS-MESSAGE": "你的账号已激活。请在下方登录，开始设计和运行流程",
+      "FAILURE-MESSAGE": "你的账号无法激活。该账号可能已激活，或激活链接已过期。"
+    },
+    "RESET-PASSWORD-REQUEST": {
+      "MESSAGE": "忘记密码？输入你的邮箱地址，我们将发送重置密码的邮件。",
+      "TITLE": "重置密码",
+      "EMAIL": "邮箱地址",
+      "EMAIL-PLACEHOLDER": "请输入你的邮箱",
+      "SECURITY-SECTION": "安全验证",
+      "CONFIRM": "申请重置密码",
+      "SUCCESS-MESSAGE": "重置密码的链接将发送至你的邮箱，请留意查收。",
+      "ERROR": {
+        "UNEXISTING-USER": "该邮箱地址对应的用户不存在。"
+      }
+    },
+    "RESET-PASSWORD": {
+      "TITLE": "重置密码",
+      "PASSWORD": "密码",
+      "PASSWORD-CONFIRM": "确认密码",
+      "PASSWORD-PLACEHOLDER": "请输入新密码",
+      "PASSWORD-CONFIRM-PLACEHOLDER": "请确认新密码",
+      "CONFIRM": "修改密码",
+      "LOADING": "正在重置密码...",
+      "SUCCESS-MESSAGE": "你的密码已修改。",
+      "LOGIN": "立即登录",
+      "FAILURE-MESSAGE": "你的密码无法重置。重置链接无效或已过期。"
+    }
+  },
+  "APP": {
+    "KICKSTART": {
+      "TITLE": "快速开发应用",
+      "DESCRIPTION": "创建流程模型、表单和应用定义，并与他人共享你的模型和定义。"
+    },
+    "TASKS": {
+      "TITLE": "任务应用",
+      "DESCRIPTION": "访问你的完整任务列表，处理所有流程应用分配给你的任务。同时可启动新的流程和任务。"
+    },
+    "IDENTITY-MANAGEMENT": {
+      "TITLE": "身份管理",
+      "TITLE-TENANT-ADMIN": "身份管理",
+      "DESCRIPTION": "管理你的个人资料：修改头像、姓名和其他设置。管理员用户可管理用户和用户组。",
+      "DESCRIPTION-TENANT-ADMIN": "管理你组织内的用户和用户组。"
+    },
+    "CUSTOM-APP" : {
+      "TITLE-TASKS": "任务",
+      "TITLE-PROCESSES": "流程"
+    },
+    "POPUP" : {
+      "ADD-APP-TITLE": "添加应用到首页",
+      "ADD-APP-SUMMARY": "将应用添加到你的首页"
+    },
+    "ACTION": {
+      "DELETE": "移除应用"
+    },
+    "MESSAGE": {
+      "DELETED": "应用已成功移除"
+    }
+  }
+}

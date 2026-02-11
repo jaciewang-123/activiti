@@ -1,0 +1,331 @@
+{
+    "COMMON": {
+        "SELECT-FOLDER": "选择文件夹..."
+    },
+    "GENERAL": {
+        "MAIN-TITLE": "Activiti - 我的任务",
+        "ERROR": {
+            "GENERIC": "抱歉，发生了错误...",
+            "UNKNOWN": "抱歉，执行请求的操作时发生未知错误。",
+            "BAD_REQUEST": "执行请求的操作时发生错误",
+            "NOT_FOUND": "你尝试访问的资源不存在",
+            "UNAUTHORIZED": "你需要登录后才能执行该操作。",
+            "FORBIDDEN": "你无权执行请求的操作",
+            "INTERNAL_SERVER_ERROR": "抱歉，执行请求的操作时发生意外错误。",
+            "UPLOAD-LIMIT-EXCEEDED": "你尝试上传的文件过大",
+            "UPLOAD-LIMIT-EXCEEDED-TRIAL-USER": "你尝试上传的文件过大。升级到企业版可上传大于 {{quota}} 的文件！",
+            "QUOTA-EXCEEDED-RUNTIME-PROCESSES": "作为试用用户，你最多可同时运行 {{quota}} 个活跃流程。",
+            "QUOTA-EXCEEDED-COMPLETED-PROCESSES": "作为试用用户，你最多可拥有 {{quota}} 个已完成流程。需删除一个已完成流程才能启动新流程。",
+            "QUOTA-EXCEEDED-TOTAL-CONTENT-SIZE": "作为试用用户，你最多可存储 {{quota}} 的内容。删除内容或完成流程可为新内容释放空间。"
+        },
+        "NAVIGATION": {
+            "TASKS": "任务",
+            "PROCESSES": "流程",
+            "DESIGN": "设计",
+            "CREATE": "+ 新建",
+            "LOGIN": "登录"
+        },
+        "TITLE": {
+            "ADD-COMMENT": "添加评论",
+            "INVOLVE-PEOPLE": "选择人员",
+            "RECENT-PEOPLE": "最近联系人",
+            "MATCHING-PEOPLE": "匹配人员",
+            "SELECT-GROUP": "选择用户组",
+            "MATCHING-GROUPS": "匹配用户组",
+            "FILTER": "筛选",
+            "SELECT-DATE": "选择日期"
+        },
+        "ACTION": {
+            "LOGOUT": "退出登录",
+            "ADD-COMMENT": "添加评论",
+            "SAVE": "保存",
+            "CANCEL": "取消",
+            "CLOSE": "关闭",
+            "CONFIRM": "确认",
+            "SHOW-MORE": "查看更多..."
+        },
+        "MESSAGE": {
+            "SELECT-PEOPLE-HELP": "使用上下箭头选择，按回车键确认",
+            "SELECT-GROUP-HELP": "使用上下箭头选择，按回车键确认",
+            "SELECT-GROUP-SEARCH-PLACEHOLDER": "搜索用户组",
+            "SELECT-GROUP-NO-MATCHING-RESULTS": "使用上方搜索框查找用户组。",
+            "UPLOAD-CONTENT": "选择或拖放文件",
+            "UPLOAD-CONTENT-NO-DROP": "选择要上传的文件",
+            "DROPZONE": "拖放文件至此处上传",
+            "YES": "是",
+            "NO": "否"
+        },
+        "TIME": {
+            "HOURS": "小时",
+            "MINUTES": "分钟",
+            "SECONDS": "秒"
+        },
+        "ABOUT": {
+            "TYPE": "类型",
+            "LICENSED-TO": "授权给",
+            "EXPIRES": "过期时间",
+            "COPYRIGHT": "© 2005-2015 Alfresco Software Inc. 保留所有权利。",
+            "LEGAL": "法律与许可"
+        }
+    },
+    "LOGIN": {
+        "TITLE": "登录",
+        "USERNAME": "用户名",
+        "USERNAME-PLACEHOLDER": "输入你的用户名",
+        "PASSWORD": "密码",
+        "PASSWORD-PLACEHOLDER": "输入你的密码",
+        "ACTION": {
+            "CONFIRM": "登录"
+        }
+    },
+    "TASK": {
+        "SECTION": {
+            "PEOPLE": "人员",
+            "CONTENT": "内容",
+            "COMMENTS": "评论",
+            "NOTES": "备注"
+        },
+        "FILTER": {
+            "CREATED-DESC": "最新优先",
+            "CREATED-ASC": "最早优先",
+            "DUE-DESC": "最晚截止",
+            "DUE-ASC": "最早截止",
+            "TEXT": "筛选",
+            "TEXT-PLACEHOLDER": "按任务名称搜索",
+            "TEXT-SUMMARY": "筛选条件：{{text}}",
+            "PROCESS-DEFINITION": "流程定义",
+            "PROCESS-DEFINITION-PLACEHOLDER": "选择流程定义...",
+            "STATE": "状态",
+            "STATE-OPEN": "未完成",
+            "STATE-COMPLETED": "已完成",
+            "ASSIGNMENT": "分配方式",
+            "ASSIGNMENT-INVOLVED": "我参与的任务",
+            "ASSIGNMENT-ASSIGNEE": "我负责的任务",
+            "ASSIGNMENT-CANDIDATE": "我为候选的任务",
+            "ASSIGNMENT-GROUP": "分配至用户组 \"{{name}}\" 的任务",
+            "RESET": "重置筛选条件"
+        },
+        "ALERT": {
+            "COMMENT-ADDED": "评论已添加至 \"{{name}}\"",
+            "PERSON-INVOLVED": "{{firstName}} {{lastName}} 已参与任务 \"{{taskName}}\"",
+            "PERSON-NO-LONGER-INVOLVED": "{{firstName}} {{lastName}} 已退出任务 \"{{taskName}}\"",
+            "CREATED": "任务 \"{{name}}\" 已创建",
+            "COMPLETED": "任务已完成",
+            "SAVED": "任务表单已保存",
+            "ASSIGNED": "任务 \"{{taskName}}\" 现已分配给 {{firstName}} {{lastName}}",
+            "RELATED-CONTENT-ADDED": "\"{{name}}\" 已添加至该任务",
+            "RELATED-CONTENT-ADDED-LOADING": "\"{{name}}\" 已添加至该任务。内容将在从外部源获取后可用。"
+        },
+        "ACTION": {
+            "COMPLETE-TASK-WITH-FORM": "完成表单",
+            "COMPLETE": "完成",
+            "CLAIM": "认领",
+            "ASSIGN": "分配",
+            "REASSIGN": "重新分配",
+            "CREATE": "+ 创建任务",
+            "CREATE-CONFIRM": "创建",
+            "INVOLVE": "+ 邀请人员参与",
+            "ADD-COMMENT": "+ 添加评论",
+            "ADD-COMMENT-CONFIRM": "添加评论",
+            "ADD-CONTENT": "+ 添加内容",
+            "CLEAR-DUEDATE": "清除截止日期",
+            "DUE-TODAY": "今日截止",
+            "CLEAR-DATE": "清除日期",
+            "DATE-TODAY": "今日",
+            "AUDIT-LOG": "审计日志"
+        },
+        "TITLE": {
+            "ASSIGN": "选择负责人",
+            "ASSIGNEE": "负责人",
+            "CONTENT": "相关内容",
+            "CREATE-NEW": "新建任务",
+            "FORM": "表单",
+            "DETAILS": "详情",
+            "ADD-RELATED-CONTENT": "添加相关内容",
+            "SELECT-DUEDATE": "选择截止日期",
+            "SELECT-DATE": "选择日期",
+            "NO-CONTENT-ITEMS": "无内容项",
+            "NO-PEOPLE-INVOLVED": "无参与人员",
+            "NO-COMMENTS": "无评论",
+            "COMMENT-COUNT": "条评论",
+            "COMMENTS-COUNT": "条评论",
+            "SHOW-DETAILS": "查看详情",
+            "SHOW-FORM": "查看表单"
+        },
+        "FIELD": {
+            "NAME": "名称",
+            "DESCRIPTION": "描述",
+            "ASSIGNEE": "负责人",
+            "DUE": "截止日期",
+            "PROCESS-INSTANCE": "所属流程",
+            "ENDED": "结束时间",
+            "DURATION": "耗时"
+        },
+        "MESSAGE": {
+            "NO-NAME": "未命名任务",
+            "NO-ASSIGNEE": "未分配负责人",
+            "NO-DUEDATE": "无截止日期",
+            "DUE-ON": "截止于",
+            "CREATED-ON": "创建于",
+            "ENDED-ON": "完成于",
+            "COMPLETED-BY": "由 {{firstName}} {{lastName}} 完成，",
+            "NO-DESCRIPTION": "该任务暂无描述",
+            "NO-RELATED-CONTENT": "该任务暂无相关内容...",
+            "NO-PEOPLE-INVOLVED": "该任务暂无参与人员...",
+            "NO-COMMENTS": "该任务暂无评论...",
+            "INVOLVE-PEOPLE-PLACEHOLDER": "+ 添加人员",
+            "CONTENT-UPLOADED-BY": "由 添加",
+            "ASSIGNEE": "分配给 {{firstName}} {{lastName}}",
+            "NEW-COMMENT-PLACEHOLDER": "输入要添加至该任务的评论",
+            "COMMENT-HEADER": "由 {{createdBy | username}} 添加，{{created | dateformat:\"fromNow\"}}",
+            "NO-FILTER": "显示你的所有任务，未应用筛选条件",
+            "FILTERED": "显示你的任务（已筛选）",
+            "NO-TASKS": "未找到匹配的任务...",
+            "DURATION": "耗时 {{duration}}",
+            "CLAIM-TASK-FIRST": "要查看并填写该任务的表单，你需要先认领该任务。可点击页面右上角的蓝色按钮进行认领。",
+            "NO-TASKS-HELP": "暂无任务可处理！你可以：",
+            "NO-SUCH-TASK-HELP": "未找到你要查看的任务！你可以：",
+            "NO-SUCH-TASK-RETURN-TO-LIST": "返回你的任务列表",
+            "NO-TASKS-CREATE-TASK": "为自己创建任务或分配给他人",
+            "NO-TASKS-CREATE-PROCESS": "启动新流程并跟踪其进度"
+        },
+        "HELP": {
+            "DESCRIPTION": "该任务暂无详情。你可通过以下操作补充：",
+            "COMPLETED-DESCRIPTION": "该已完成任务暂无详情。",
+            "DESCRIPTION-WITH-CLAIM": "该任务暂无详情。你可通过以下操作补充。此外，完成该任务前需先点击页面右上角的蓝色按钮认领任务。",
+            "ADD-PEOPLE": "邀请他人参与协作",
+            "ADD-COMMENT": "添加评论告知他人",
+            "ADD-CONTENT": "添加文档分享信息"
+        }
+    },
+    "PROCESS": {
+        "ALERT": {
+            "COMMENT-ADDED": "评论已添加",
+            "STARTED": "新的 \"{{processDefinitionName}}\" 流程已启动",
+            "START-PROCESS-CONTENT-ADD-FAILED": "向流程添加 {{noOfFiles}} 个文件失败"
+        },
+        "TITLE": {
+            "DIAGRAM": "流程图表"
+        },
+        "FILTER": {
+            "CREATED-DESC": "最新优先",
+            "CREATED-ASC": "最早优先",
+            "ENDED-DESC": "最近完成",
+            "ENDED-ASC": "最早完成",
+            "STATE-SUMMARY": "显示 {{state.title | translate}} 流程",
+            "STATE": "流程状态",
+            "STATE-RUNNING": "运行中",
+            "STATE-COMPLETED": "已完成",
+            "STATE-ALL": "全部"
+        },
+        "MESSAGE": {
+            "NO-DESCRIPTION": "该流程实例暂无描述",
+            "NO-FILTER": "显示所有流程实例（未筛选）",
+            "NO-INSTANCES": "未找到匹配的流程实例...",
+            "NO-INSTANCES-HELP": "当前无运行中的流程。若流程已完成，可通过流程列表筛选条件查找。你可以：",
+            "NO-INSTANCES-HELP-START": "启动新流程并跟踪其进度",
+            "NO-TASKS": "当前无活跃任务...",
+            "NO-COMPLETED-TASKS": "暂无已完成任务...",
+            "NO-BUSINESS-KEY": "未设置业务键",
+            "CATEGORY": "分类：{{processDefinitionCategory}}",
+            "NEW-COMMENT-PLACEHOLDER": "输入要添加至该流程的评论",
+            "COMMENT-HEADER": "由 {{createdBy | username}} 添加，{{created | dateformat:\"fromNow\"}}",
+            "SELECT-DEFINITION": "从下方列表选择要启动的流程",
+            "NO-PROCESS-DEFINITIONS": "暂无可用流程定义，无法启动流程",
+            "START-PROCESS": "启动流程",
+            "STARTED-BY": "由 {{firstName}} {{lastName}} 启动",
+            "NO-PROCESS-DEFINITION-SELECTED-HELP": "请选择流程定义"
+        },
+        "ACTION": {
+            "CREATE": "+ 启动流程",
+            "BACK-TO-LIST": "返回流程实例列表",
+            "SHOW-DIAGRAM": "查看图表",
+            "CANCEL": "取消流程",
+            "DELETE": "删除流程",
+            "ADD-COMMENT": "+ 添加评论",
+            "ADD-COMMENT-CONFIRM": "添加评论",
+            "AUDIT-LOG": "审计日志"
+        },
+        "FIELD": {
+            "BUSINESS-KEY": "业务键",
+            "CATEGORY": "分类",
+            "PROCESS-DEFINITION": "流程定义",
+            "STARTED": "启动时间",
+            "STARTED-BY": "启动人",
+            "ENDED": "结束时间",
+            "NAME": "流程实例名称",
+            "NAME-PLACEHOLDER": "为即将启动的流程输入可选名称"
+        },
+        "SECTION": {
+            "ACTIVE-TASKS": "活跃任务",
+            "START-FORM": "启动表单",
+            "COMPLETED-TASKS": "已完成任务",
+            "COMMENTS": "评论",
+            "CONTENT": "内容"
+        },
+        "POPUP": {
+            "CANCEL-TITLE": "取消流程？",
+            "CANCEL-DESCRIPTION": "确定要取消流程 {{name}} 吗？",
+            "DELETE-TITLE": "删除流程？",
+            "DELETE-DESCRIPTION": "确定要删除流程 {{name}} 吗？该流程相关的所有任务、内容和评论将被永久删除。"
+        }
+    },
+    "INVOLVE-PEOPLE": {
+        "NO-MATCHING-RESULTS": "使用上方搜索框查找用户，或 ",
+        "SEARCH-PLACEHOLDER": "搜索用户",
+        "USE-EMAIL": "通过邮箱地址选择人员",
+        "EMAIL-PLACEHOLDER": "输入邮箱地址",
+        "EMAIL-HELP": "按回车键或点击按钮继续。该人员将收到邮件通知或被邀请注册",
+        "BACK-TO-SEARCH": "返回搜索",
+        "ACTION-SELECT": "选择"
+    },
+    "INTEGRATION": {
+        "ALERT": {}
+    },
+    "CONTENT": {
+        "SIMPLE-TYPE": {
+            "WORD": "文档",
+            "EXCEL": "电子表格",
+            "PDF": "PDF文档",
+            "IMAGE": "图片",
+            "FOLDER": "文件夹",
+            "CONTENT": "内容"
+        },
+        "MESSAGE": {
+            "NO-PREVIEW-AVAILABLE": "暂无预览",
+            "PREVIEW-PENDING": "正在生成预览...",
+            "CONTENT-PENDING": "正在获取内容...",
+            "NOT-FOUND": "未找到该内容",
+            "DELETE-CONFIRMATION": "确定要删除 {{name}} 吗？",
+            "DROP": "拖放或 ",
+            "SELECT": "选择文件",
+            "DRAGOVER": "拖放文件至此处上传",
+            "EXTERNAL-ONLY": "选择内容来源"
+        },
+        "TITLE": {
+            "DELETE": "删除内容",
+            "NOT-FOUND": "文件未找到"
+        },
+        "ACTION": {}
+    },
+    "FORM": {
+        "ACTION": {
+            "SAVE": "保存"
+        },
+        "DEFAULT-OUTCOME": {
+            "COMPLETE": "完成",
+            "START-PROCESS": "启动流程"
+        },
+        "MESSAGE": {
+            "SELECT-PERSON": "未选择人员...",
+            "SELECT-GROUP": "未选择用户组...",
+            "EMPTY": "（空）"
+        }
+    },
+    "APP-DEFINITION": {
+        "MESSAGE": {
+            "NOT-FOUND": "未找到指定ID的应用定义",
+            "MISSING": "Activiti 以集成模式运行，但缺少必需的应用定义"
+        }
+    }
+}
